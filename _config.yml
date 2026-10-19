@@ -60,6 +60,10 @@ og_image:
 google_analytics:
 google_site_verification:
 
+# GoatCounter account name (the part before .goatcounter.com).
+# Leave empty to disable. Keep the dashboard private in GoatCounter settings.
+goatcounter_code: anda
+
 # -----------------------------------------------------------------------------
 # Blog
 # -----------------------------------------------------------------------------
