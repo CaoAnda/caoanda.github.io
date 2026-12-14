@@ -12,3 +12,7 @@ Retrieved 2026-09-29. The figures belong to their respective authors and remain 
 
 - `rssam-framework.png`: RS-SAM, Figure 1 on PDF page 5 (printed page 998), extracted from the [ACCV 2024 open-access paper](https://openaccess.thecvf.com/content/ACCV2024/papers/Zhang_RS-SAM_Integrating_Multi-Scale_Information_for_Enhanced_Remote_Sensing_Image_Segmentation_ACCV_2024_paper.pdf) at 216 dpi. Full framework image retained; caption omitted.
 - `metacompress-framework.png`: Rethinking Token Reduction for Large Vision-Language Models, `figures/fig-meta_comp.pdf` from the [arXiv LaTeX source](https://arxiv.org/src/2603.21701), rendered at 1200 px width. Both the overall pipeline and compression module retained.
+
+## Additional preview (2026-12-14)
+
+- `amc-attention-shift.png`: Beyond Parameters: Preserving Attention Dynamics in LoRA Merging, Figure 2, page 4 of the AAAI 2027 submission. Full scatter plot rendered at 360 dpi, excluding the caption.
